@@ -1,0 +1,6 @@
+# Keep personal work files, assets and captures out of the public catalog.
+*
+!*/
+!README.md
+!/.gitignore
+!/mods/**/preview.png
