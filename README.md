@@ -5,7 +5,7 @@ A collection of cosmetic mods for **Arknights: Endfield** using EFMI and XXMI La
 | Operator | Outfit | Version | Download |
 | --- | --- | --- | --- |
 | Last Rite | [Blood Moon · Agent Nocturne](mods/last-rite/nocturne/) | V4 | [EFMI ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/last-rite-nocturne-v4/LastRite-Nocturne-V4-EFMI.zip) |
-| Yvonne | [Redline](mods/yvonne/redline/) | V12 | [EFMI ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/yvonne-redline-v12/Redline-Yvonne-V12-EFMI.zip) |
+| Yvonne | [Redline](mods/yvonne/redline/) | V15 | [EFMI ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/yvonne-redline-v15/Redline-Yvonne-V15-EFMI.zip) |
 
 ## Installation
 
