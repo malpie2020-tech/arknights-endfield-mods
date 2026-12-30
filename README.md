@@ -23,5 +23,6 @@ Only approved final builds are published here. Work in progress, test ZIPs, fram
 2. Resolve defects, retest and approve the exact build for release.
 3. Extract the EFMI ZIP into a clean folder and verify the install layout and contents against the approved build.
 4. Publish the ZIP under [Releases](https://github.com/malpie2020-tech/arknights-endfield-mods/releases). Verify the download and SHA-256 checksum, then update the catalog. Each mod page carries its own preview, options and known limitations.
+5. Retire superseded versions of the same outfit and variant after verifying the new release and its links. Keep one current download per variant. Other outfits and supported variants stay available.
 
 Unofficial fan project. The game and its characters belong to their respective owners.
