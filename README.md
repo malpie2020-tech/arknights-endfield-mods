@@ -3,6 +3,7 @@
 | Operator | Outfit and settings | Download |
 | --- | --- | --- |
 | Last Rite | [Blood Moon · Agent Nocturne](mods/last-rite/nocturne/) | [V5 ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/last-rite-nocturne-v5/LastRite-Nocturne-V5-EFMI.zip) |
+| Male Endministrator | [Commander](mods/male-endministrator/commander/) | [V1 ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/male-endministrator-commander-v1/Male-Endministrator-Commander-V1-EFMI.zip) |
 | Yvonne | [Redline](mods/yvonne/redline/) | [V16 ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/yvonne-redline-v16/Redline-Yvonne-V16-EFMI.zip) |
 
 ## Installation
