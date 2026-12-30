@@ -15,4 +15,13 @@ A collection of cosmetic mods for **Arknights: Endfield** using EFMI and XXMI La
 
 To uninstall, move the outfit folder out of Mods and reload. Game updates may change how a mod displays.
 
+## Release process
+
+Only approved final builds are published here. Work in progress, test ZIPs, frame dumps and editable source files stay local.
+
+1. Check the outfit against its theme. Review textures, lighting and clipping in motion, then test equipment and effects in game.
+2. Resolve defects, retest and approve the exact build for release.
+3. Extract the EFMI ZIP into a clean folder and verify the install layout and contents against the approved build.
+4. Publish the ZIP under [Releases](https://github.com/malpie2020-tech/arknights-endfield-mods/releases). Verify the download and SHA-256 checksum, then update the catalog. Each mod page carries its own preview, options and known limitations.
+
 Unofficial fan project. The game and its characters belong to their respective owners.
