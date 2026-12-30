@@ -6,8 +6,6 @@ A collection of cosmetic mods for **Arknights: Endfield** using EFMI and XXMI La
 | --- | --- | --- | --- |
 | Yvonne | [Redline](mods/yvonne/redline/) | V12 | [EFMI ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/yvonne-redline-v12/Redline-Yvonne-V12-EFMI.zip) |
 
-[![Front and back Blender previews of Yvonne wearing Redline](mods/yvonne/redline/preview.png)](mods/yvonne/redline/)
-
 ## Installation
 
 1. Download the EFMI ZIP for the operator you want. Each outfit has its own [release](https://github.com/malpie2020-tech/arknights-endfield-mods/releases).
