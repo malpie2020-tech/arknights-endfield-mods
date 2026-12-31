@@ -8,7 +8,7 @@
 | Male Endministrator | [Commander](mods/male-endministrator/commander/) | [V1 ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/male-endministrator-commander-v1/Male-Endministrator-Commander-V1-EFMI.zip) |
 | Perlica | [Adjutant](mods/perlica/adjutant/) | [V2 ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/perlica-adjutant-v2/Perlica-Adjutant-V2-EFMI.zip) |
 | Xaihi | [Glass Cipher](mods/xaihi/glass-cipher/) | [V13 ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/xaihi-glass-cipher-v13/Xaihi-Glass-Cipher-13-EFMI.zip) |
-| Yvonne | [Redline](mods/yvonne/redline/) | [V16 ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/yvonne-redline-v16/Redline-Yvonne-V16-EFMI.zip) |
+| Yvonne | [Redline](mods/yvonne/redline/) | [V24 ZIP](https://github.com/malpie2020-tech/arknights-endfield-mods/releases/download/yvonne-redline-v24/Redline-Yvonne-V24-EFMI.zip) |
 
 ## Installation
 
